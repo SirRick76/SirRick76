@@ -53,7 +53,7 @@ Just like basketball, development is all about discipline, consistency and teamw
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,postgres,unity&theme=dark" />
 
 </div>
 
