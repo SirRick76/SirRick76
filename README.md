@@ -25,16 +25,15 @@
 ## 🏀 ABOUT ME
 
 ```yaml
-name: SirRick76
-role: Developer
+name: Ricardo Ferreira
+role: Developer/Data Analyst
 interests:
   - Software Development
   - Web Development
-  - Mobile Development
+  - Data Analyst
   - Basketball
   - Technology
 
-motto: "Built Different."
 ```
 
 I'm passionate about technology, software development and creating things that make a difference.
