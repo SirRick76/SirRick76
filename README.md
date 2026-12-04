@@ -90,19 +90,6 @@ Just like basketball, development is all about discipline, consistency and teamw
 
 ---
 
-<!-- ================= GITHUB STATS ================= -->
-
-## 🏆 SEASON STATISTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SirRick76&show_icons=true&hide_border=true&bg_color=101820&title_color=E87932&icon_color=E87932&text_color=F4E8D0&ring_color=E87932" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SirRick76&layout=compact&hide_border=true&bg_color=101820&title_color=E87932&text_color=F4E8D0" />
-
-</div>
-
----
 
 ## 🔥 TRAINING STREAK
 
@@ -114,17 +101,7 @@ Just like basketball, development is all about discipline, consistency and teamw
 
 ---
 
-<!-- ================= CONTRIBUTIONS ================= -->
 
-## 📈 THE SEASON NEVER ENDS
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SirRick76&bg_color=101820&color=F4E8D0&line=E87932&point=FFFFFF&area=true&hide_border=true" />
-
-</div>
-
----
 
 <!-- ================= FOOTER ================= -->
 
